@@ -1,0 +1,22 @@
+Data manipulation
+
+pandas
+numpy
+
+Data visualization
+
+matplotlib
+
+Machine Learning
+
+scikit-learn
+xgboost
+
+Model explainability
+
+shap
+
+Notebook environment
+
+jupyter
+ipykernel
