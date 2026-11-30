@@ -28,6 +28,12 @@ La variable se construye a partir de `Diabetes_012`, agrupando las clases origin
 
 El conjunto contiene indicadores de salud, hábitos, condiciones preexistentes y variables sociodemográficas.
 
+El proyecto utiliza el archivo 4_classification_diabetes.csv, proporcionado como material de estudio durante la cursada.
+
+El dataset contiene registros relacionados con indicadores de salud y factores de riesgo asociados a la diabetes.
+
+Nota: El archivo se utiliza exclusivamente con fines educativos y académicos. Su redistribución está sujeta a las condiciones de uso establecidas por el curso.
+
 ## Metodología
 
 ### 1. Análisis exploratorio de datos (EDA)
